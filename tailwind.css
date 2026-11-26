@@ -71,7 +71,9 @@ h1{
     margin:auto;
 }
 
-
+.new-selector{
+    width: 120px;
+}
 .box{
     width: 250px;
     height: 230px;
